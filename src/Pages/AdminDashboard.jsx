@@ -90,7 +90,7 @@ const openEditModal = (book) => {
         <Card key={book._id} className="admin-book-card m-3 p-0 text-white">
           <Card.Img
             variant="top"
-            src={`http://localhost:8000/uploads/${book.image}`}
+src={`${BASE_URL}/uploads/${book.image}`}
             height={250}
             style={{
               objectFit: 'cover',
