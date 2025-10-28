@@ -6,7 +6,7 @@ export const loginAPI = `${BASE_URL}/api/auth/login`;
 
 // Books
 export const addBookAPI = `${BASE_URL}/api/books/add`;
-export const getAllBooksAPI = `${BASE_URL}/api/books/getAllBooks`;
+export const getAllBooksAPI = `${BASE_URL}/api/books`;
 export const updateBookAPI = (bid) => `${BASE_URL}/api/books/${bid}/update`;
 export const deleteBookAPI = (bid) => `${BASE_URL}/api/books/${bid}/delete`;
 
