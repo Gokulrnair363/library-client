@@ -5,6 +5,7 @@ import { getAllBooksAPI, deleteBookAPI } from '../Services/allAPI';
 import { commonAPI } from '../Services/commonAPI';
 import Add from '../Components/Add';
 import Edit from '../Components/EditProject';
+import { BASE_URL } from '../Services/server_url';
 function AdminDashboard() {
   const [books, setBooks] = useState([]);
 const [showEdit, setShowEdit] = useState(false);
@@ -16,7 +17,7 @@ const openEditModal = (book) => {
 };
   const fetchBooks = async () => {
     try {
-      const result = await commonAPI('get', getAllBooksAPI());
+      const result = await commonAPI('get', getAllBooksAPI);
       setBooks(result.data);
     } catch (err) {
       console.error(err);
